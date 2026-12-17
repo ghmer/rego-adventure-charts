@@ -2,6 +2,29 @@ apiVersion: v1
 entries:
   rego-adventure:
   - apiVersion: v2
+    appVersion: v2.8.1
+    created: "2026-12-17T23:17:09.584015681Z"
+    description: Interactive quest-based learning platform for Policy-Based Access
+      Control with Open Policy Agent and Rego
+    digest: f5ef65c9f95d8860f019f27a0643a8dcd44eea0b19bc920072a43b6ce8dbfccb
+    home: https://github.com/ghmer/rego-adventure
+    keywords:
+    - rego
+    - open-policy-agent
+    - opa
+    - pbac
+    maintainers:
+    - email: mario@parzival.link
+      name: ghmer
+    name: rego-adventure
+    sources:
+    - https://github.com/ghmer/rego-adventure
+    - https://github.com/ghmer/rego-adventure-charts
+    type: application
+    urls:
+    - https://github.com/ghmer/rego-adventure-charts/releases/download/rego-adventure-2.8.1/rego-adventure-2.8.1.tgz
+    version: 2.8.1
+  - apiVersion: v2
     appVersion: v2.8.0
     created: "2026-12-10T19:56:14.55738242Z"
     description: Interactive quest-based learning platform for Policy-Based Access
@@ -93,4 +116,4 @@ entries:
     urls:
     - https://github.com/ghmer/rego-adventure-charts/releases/download/rego-adventure-2.5.4/rego-adventure-2.5.4.tgz
     version: 2.5.4
-generated: "2026-12-10T19:56:14.557397849Z"
+generated: "2026-12-17T23:17:09.584027339Z"
